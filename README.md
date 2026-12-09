@@ -84,6 +84,10 @@ Let Ri = Rf = 10 KΩ
   **TABULATION:**
  <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/fbb0d4b0-9732-4289-a5f6-a0636a51199b" />
 
+ **GRAPH:**
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/cae0b974-c20f-425a-8ba2-c93ea082b895" />
+
+
 
 
 
@@ -99,8 +103,11 @@ Let Ri = Rf = 10 KΩ
   **TABULATION:**
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/3f914421-70ef-4b3e-b4af-f6ebe0da37a3" />
 
-  **BPF:**
- 
+**GRAPH:**
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/9aaeb3f7-bda0-44a2-a061-3f1ef6052c26" />
+
+
+  
   **BPF:**
   **CIRCUIT DIAGRAM**
 <img width="1600" height="905" alt="image" src="https://github.com/user-attachments/assets/7aff91af-f279-4503-a316-3f75c976d574" />
@@ -115,6 +122,7 @@ Let Ri = Rf = 10 KΩ
 <img width="1600" height="1114" alt="image" src="https://github.com/user-attachments/assets/3759d634-48f8-403c-a56a-eb18213afbbe" />
 
 **GRAPH:**
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/062b5a0d-f904-4e15-9530-94d3194ce409" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
