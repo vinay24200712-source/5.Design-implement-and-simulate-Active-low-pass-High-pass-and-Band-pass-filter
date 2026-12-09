@@ -85,6 +85,7 @@ Let Ri = Rf = 10 KΩ
  <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/fbb0d4b0-9732-4289-a5f6-a0636a51199b" />
 
  **GRAPH:**
+ 
 <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/cae0b974-c20f-425a-8ba2-c93ea082b895" />
 
 
@@ -104,6 +105,7 @@ Let Ri = Rf = 10 KΩ
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/3f914421-70ef-4b3e-b4af-f6ebe0da37a3" />
 
 **GRAPH:**
+
 <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/9aaeb3f7-bda0-44a2-a061-3f1ef6052c26" />
 
 
