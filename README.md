@@ -74,24 +74,30 @@ Let Ri = Rf = 10 KΩ
 
 **LPF:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/e5f993ec-09b9-43dd-ab10-a5b57a2d7277" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/183e2a86-b194-4efd-af5e-eac4a99bdd2a" />
 
 
   **TABULATION:**
- 
+ <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/fbb0d4b0-9732-4289-a5f6-a0636a51199b" />
+
 
 
 
 **HPF:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/0003913c-61ec-4f00-8873-9a1c23cbab18" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/a912bafa-2814-4406-b26d-37f8f8196e26" />
 
 
   **TABULATION:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/3f914421-70ef-4b3e-b4af-f6ebe0da37a3" />
 
   **BPF:**
   **CIRCUIT DIAGRAM**
