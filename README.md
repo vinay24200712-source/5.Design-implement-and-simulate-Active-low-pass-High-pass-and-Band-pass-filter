@@ -100,13 +100,21 @@ Let Ri = Rf = 10 KΩ
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/3f914421-70ef-4b3e-b4af-f6ebe0da37a3" />
 
   **BPF:**
+ 
+  **BPF:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="905" alt="image" src="https://github.com/user-attachments/assets/7aff91af-f279-4503-a316-3f75c976d574" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="651" alt="image" src="https://github.com/user-attachments/assets/74804550-6d64-4954-bd19-d079e4220cb7" />
 
 
   **TABULATION:**
+
+<img width="1600" height="1114" alt="image" src="https://github.com/user-attachments/assets/3759d634-48f8-403c-a56a-eb18213afbbe" />
+
+**GRAPH:**
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
