@@ -122,6 +122,7 @@ Let Ri = Rf = 10 KΩ
 <img width="1600" height="1114" alt="image" src="https://github.com/user-attachments/assets/3759d634-48f8-403c-a56a-eb18213afbbe" />
 
 **GRAPH:**
+
 <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/062b5a0d-f904-4e15-9530-94d3194ce409" />
 
 **LT-SPICE Tool:PROCEDURE:**
